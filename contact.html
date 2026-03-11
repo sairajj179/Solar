@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a free solar consultation with GreenCharge. Our experts will help you choose the right system for your home.">
+  <title>Contact Us — GreenCharge</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">☀</span> GreenCharge
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="estimator.html">Estimator</a>
+        <a href="plans.html">Plans</a>
+        <a href="subsidy.html">Subsidy</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </nav>
+
+  <main>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Book a Free Consultation</h1>
+        <p>Talk to our solar experts and take the first step toward clean energy for your home.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form + Sidebar -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Form -->
+          <div class="contact-form-card animate-fadeInUp">
+            <h3>Schedule Your Consultation</h3>
+            <p class="text-light" style="margin-bottom:var(--space-xl)">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="contactName">Full Name</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="John Doe">
+                  <p class="error-msg" id="contactNameError">Please enter your full name.</p>
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email Address</label>
+                  <input type="email" id="contactEmail" class="form-control" placeholder="john@example.com">
+                  <p class="error-msg" id="contactEmailError">Please enter a valid email address.</p>
+                </div>
+              </div>
+
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="contactPhone">Phone Number</label>
+                  <input type="tel" id="contactPhone" class="form-control" placeholder="+91 98765 43210">
+                  <p class="error-msg" id="contactPhoneError">Please enter a valid 10-digit phone number.</p>
+                </div>
+                <div class="form-group">
+                  <label for="contactCity">City</label>
+                  <select id="contactCity" class="form-control">
+                    <option value="">— Select City —</option>
+                    <option value="delhi">New Delhi</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="bangalore">Bangalore</option>
+                    <option value="chennai">Chennai</option>
+                    <option value="hyderabad">Hyderabad</option>
+                    <option value="pune">Pune</option>
+                    <option value="ahmedabad">Ahmedabad</option>
+                    <option value="jaipur">Jaipur</option>
+                    <option value="lucknow">Lucknow</option>
+                    <option value="noida">Noida / Ghaziabad</option>
+                    <option value="kolkata">Kolkata</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <p class="error-msg" id="contactCityError">Please select your city.</p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactDate">Preferred Consultation Date</label>
+                <input type="date" id="contactDate" class="form-control">
+                <p class="error-msg" id="contactDateError">Please select a future date.</p>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message (Optional)</label>
+                <textarea id="contactMessage" class="form-control" placeholder="Tell us about your roof type, electricity usage, or any specific questions..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Submit Consultation Request</button>
+            </form>
+
+            <div id="contactFormMessage" class="form-message"></div>
+          </div>
+
+          <!-- Sidebar -->
+          <div class="contact-sidebar animate-fadeInUp delay-2">
+
+            <div class="contact-info-card">
+              <h4>Get in Touch</h4>
+              <div class="contact-detail">
+                <div class="contact-detail-icon">📞</div>
+                <div>
+                  <strong>Phone</strong>
+                  <p>+91 98765 43210</p>
+                  <p class="text-light" style="font-size:0.85rem">Mon – Sat, 9 AM – 7 PM</p>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon">✉</div>
+                <div>
+                  <strong>Email</strong>
+                  <p>support@greencharge.in</p>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-detail-icon">📍</div>
+                <div>
+                  <strong>Office</strong>
+                  <p>Tower B, Sector 62<br>Noida, Uttar Pradesh 201301</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <h4>Service Coverage</h4>
+              <p class="text-light" style="font-size:0.9rem;margin-bottom:var(--space-sm)">We currently serve homeowners in:</p>
+              <ul class="coverage-list">
+                <li>New Delhi</li>
+                <li>Noida / NCR</li>
+                <li>Mumbai</li>
+                <li>Bangalore</li>
+                <li>Chennai</li>
+                <li>Hyderabad</li>
+                <li>Pune</li>
+                <li>Ahmedabad</li>
+                <li>Jaipur</li>
+                <li>Lucknow</li>
+                <li>Kolkata</li>
+                <li>Chandigarh</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>☀ GreenCharge</h4>
+          <p>India's trusted rooftop solar installation partner. Making clean energy accessible, affordable, and hassle-free for every homeowner.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="estimator.html">Estimator</a></li>
+            <li><a href="plans.html">Plans</a></li>
+            <li><a href="subsidy.html">Subsidy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>📞 +91 98765 43210</p>
+          <p>✉ support@greencharge.in</p>
+          <p>📍 Sector 62, Noida, UP 201301</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 GreenCharge Solar Solutions. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
